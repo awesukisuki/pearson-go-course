@@ -35,3 +35,6 @@ Thumbs.db
 # Build output
 bin/
 dist/
+
+# Cloned repositories (we've copied the content we need)
+PearsonCourses/
